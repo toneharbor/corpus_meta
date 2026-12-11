@@ -1,0 +1,8 @@
+# 索引分片与 wasm 均为二进制，不做换行归一化与文本 diff
+*.pf_index binary
+*.pf_meta binary
+*.wasm binary
+*.pagefind binary
+
+# JSON 保持原样，避免行尾差异污染 diff
+*.json -text

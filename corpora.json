@@ -1,0 +1,31 @@
+{
+  "site": {
+    "title": "药典与药品标准",
+    "subtitle": "在线全文数据库"
+  },
+  "default": "chp2025",
+  "corpora": [
+    {
+      "id": "chp2025",
+      "label": "中华人民共和国药典（2025年版）",
+      "short": "2025 年版",
+      "kind": "pharmacopoeia",
+      "prefix": "./corpus/chp2025/",
+      "total": 6347,
+      "volumes": 4,
+      "version": "f5f13a7473",
+      "status": "ready"
+    },
+    {
+      "id": "chp2020",
+      "label": "中华人民共和国药典（2020年版）",
+      "short": "2020 年版",
+      "kind": "pharmacopoeia",
+      "prefix": "./corpus/chp2020/",
+      "total": 6080,
+      "volumes": 4,
+      "version": "4c94a93f92",
+      "status": "ready"
+    }
+  ]
+}
