@@ -13,7 +13,7 @@
       "prefix": "./corpus/chp2025/",
       "total": 6347,
       "volumes": 4,
-      "version": "f5f13a7473",
+      "version": "6f4d8855c3",
       "status": "ready"
     },
     {
@@ -24,7 +24,7 @@
       "prefix": "./corpus/chp2020/",
       "total": 6080,
       "volumes": 4,
-      "version": "4c94a93f92",
+      "version": "240da1dbd3",
       "status": "ready"
     }
   ]
